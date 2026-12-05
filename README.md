@@ -32,7 +32,7 @@ manual-buenas-practicas-uvm/
 │   ├── 04-formato-y-citacion-apa.md
 │   └── 05-presentacion-y-entrega.md
 ├── imagenes/
-│   └── README.md
+│   └── gitkeep
 └── referencias/
     └── fuentes-apa.md
 ```
