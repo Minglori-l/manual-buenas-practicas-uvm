@@ -34,7 +34,7 @@ manual-buenas-practicas-uvm/
 ├── imagenes/
 │   └── gitkeep
 └── referencias/
-    └── fuentes-apa.md
+    └── bibliografia.md
 ```
 
 ## Integrantes
